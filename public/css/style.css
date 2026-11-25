@@ -162,3 +162,10 @@ button,input,select,textarea{font-family:inherit}
 #portfolio .partner{background:#fff;box-shadow:0 5px 22px #40301e06}
 #portfolio .filters button:not([aria-pressed=true]){background:#fffffff0}
 @media(max-width:720px){#portfolio{background-size:auto 100%;background-position:center}#portfolio .section-head{background:#f7f6f2b8;padding:18px;border-left:2px solid var(--orange)}}
+
+/* Preserve OEM artwork proportions and colors inside the homepage cards. */
+.partner-grid .partner-logo{display:flex;align-items:center;justify-content:flex-start;height:106px;margin:18px 0 10px}
+.partner-grid .partner-logo img{display:block;width:auto;height:auto;max-width:100%;max-height:90px;object-fit:contain}
+.partner-grid .partner-logo img[src$="WeGuard.png"]{max-height:82px}
+.oem-logo-note{font-size:11px;line-height:1.6;color:var(--muted);text-align:center;margin:24px 0 0}
+.partner-grid .partner-product-name{font-size:18px;font-weight:600;letter-spacing:-.3px;margin:12px 0 8px;line-height:1.4}

@@ -1,4 +1,4 @@
-// Official sources reviewed 16 November 2026. Order follows the requested portfolio order.
+// Partner order follows the requested portfolio order.
 module.exports = [
   {
     "slug": "acronis",
